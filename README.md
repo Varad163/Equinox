@@ -57,7 +57,7 @@ A comprehensive full-stack application for managing group expenses and donations
 
 ### Prerequisites
 
-- Node.js 18+ 
+- Node.js 24.x (LTS)
 - PostgreSQL database (or NeonDB account)
 - Google OAuth credentials (optional)
 
